@@ -16,7 +16,7 @@ Regresyonda test RMSE 6,24 gün, sınıflandırmada test doğruluğu %74 oldu. M
 
 ## Veri Seti
 
-*****Hospital Inpatient Discharges (SPARCS De-Identified): 2021** (New York Eyaleti Sağlık Bakanlığı) — [Kaggle](https://www.kaggle.com/datasets/bhautikmangukiya12/hospital-inpatient-discharges-dataset)
+**Hospital Inpatient Discharges (SPARCS De-Identified): 2021** (New York Eyaleti Sağlık Bakanlığı) — [Kaggle](https://www.kaggle.com/datasets/bhautikmangukiya12/hospital-inpatient-discharges-dataset)
 
 CSV dosyası repoya eklenmemiştir. İndirip `Hospital_Inpatient_Discharges.csv` adıyla defterle aynı klasöre koyun.
 
